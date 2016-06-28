@@ -111,11 +111,11 @@ The button on the top right of the spreadsheet can be used to flick between edit
 
 ### Common issues
 
-_Change to a cell not visible_
+**Change to a cell not visible**
 
 Note that once you have made a change to a cell, you may have to click elsewhere in the spreadsheet before saving to see this change take effect. 
 
-_Issue with changing formatting (colour) of cell_
+**Issue with changing formatting (colour) of cell**
 
 You may find that sometimes when changing the formatting (colour) of a cell, it won’t change away from the existing formatting. If this happens, try clicking elsewhere in the spreadsheet. If this doesn’t help, try setting the formatting to none, clicking elsewhere in the spreadsheet, saving the question and reopening it before setting it to the correct formatting.
 
