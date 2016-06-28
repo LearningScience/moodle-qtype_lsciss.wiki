@@ -1,1 +1,1 @@
-Welcome to the moodle-qtype_lsciss wiki! Some documentation will be added here in the future.
+Welcome to the moodle-qtype_lsciss wiki!
