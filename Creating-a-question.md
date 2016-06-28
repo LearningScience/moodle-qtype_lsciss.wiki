@@ -93,7 +93,7 @@ Whichever option is selected, feedback as to the correct answer or the range of 
 
 In this example, the correct answer is 18.52 and an absolute range of 2 has been set:
 
-[screenshot-10]
+![screenshot-10](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screenshot-10.png)
 
 ### 8. Enter specific feedback for each calculation (if required).
 
