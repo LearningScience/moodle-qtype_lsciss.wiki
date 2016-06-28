@@ -65,11 +65,13 @@ Select a cell and then use the area indicated above the spreadsheet to set wheth
 Enter the number of decimal places or significant figures into the value box to the left of these radio buttons. In this example, the calculation will be marked as correct to 3 significant figures.
 
 **Absolute range**
+
 Using an absolute range will mean the calculation will be marked as correct if it is the expected figure plus or minus whatever is entered into the value box. 
 
 For example, if the expected answer based on a student’s raw data was 20.414573 and the range was set as absolute with 2 entered into the value box, anything between 18.414573 and 22.414573 would be marked as correct.
 
 **Significant figures**
+
 Using the significant figures option will mean that a calculation is marked as correct if the correct answer is provided to at least this many significant figures. 
 
 For example, if the absolute answer is 20.414573 and the question is marked to 3 significant figures:
@@ -78,6 +80,7 @@ For example, if the absolute answer is 20.414573 and the question is marked to 3
 - 20.41 and anything with more decimal places than this would also be marked as correct
 
 **Decimal places**
+
 Using the decimal places option will mean that a calculation is marked as correct if the correct answer is provided to at least one decimal place. However, the numbers after the decimal point can be anything and are not marked. **For this reason, it is advisable to use significant figures and not decimal places.**
 
 For example, if the absolute answer is 20.414573 and the question is marked to 3 decimal places:
