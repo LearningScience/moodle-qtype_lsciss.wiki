@@ -97,6 +97,8 @@ In this example, the correct answer is 18.52 and an absolute range of 2 has been
 
 ### 8. Enter specific feedback for each calculation (if required).
 
+![screenshot-11](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-11.png)
+
 As well as the general feedback that will appear beneath the question (in the same way as many other Moodle questions), you can also provide feedback specific for each calculation. This can only be plain text (no formatting) and cannot include images. It is entered by selecting the appropriate cell and then typing the feedback into the box indicated above the spreadsheet. You can expand this box by dragging the bottom left hand corner.
 
 This type of feedback will appear when reviewing a quiz by rolling over the relevant cell or cells. If using calculation specific feedback (as opposed to just the general feedback), it is a good idea to use the general feedback box to instruct students to rollover the calculations for feedback as this may not be intrinsically obvious.
