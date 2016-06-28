@@ -1,22 +1,22 @@
 When setting up the question, the first part looks familiar as a Moodle question with places to enter a question name, question text and general feedback:
 
-[screenshot-1]
+![screenshot-1](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-1.png)
 
 Underneath this is a spreadsheet where you will set up a table containing column, row headings and cells for students to enter data and their calculations:
 
-[screenshot-2]
+![screenshot-2](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-2.png)
 
 ----------------------------------------------------------------------------------------------------------------
 
 ### 1. Start by entering a title for your table (if there will be one) and the column and row headings. 
 
-[screenshot-2]
+![screenshot-3](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-3.png)
 
 Unlike Excel, you are not able to insert rows or columns so you may wish to leave a few blank rows above (and possibly a couple of columns to the left of) the table in case you need to move cells around later on.  Remember to leave a blank row wherever you want space between the title and table or different parts of the table.
 
 ### 2. Format the column and row headings using the radio buttons on the top left of the spreadsheet.
 
-[screenshot-3]
+![screenshot-4](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-4.png)
 
 A section heading (blue) means that this will take the whole row and is used for titles or breaks in a table.
 
@@ -26,7 +26,7 @@ Anything that is not formatted using the radio buttons will be ignored and not a
 
 ### 3. Format any text in the column and row headings using html tags.
 
-[screenshot-4]
+![screenshot-5](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-5.png)
 
 You will need both an opening and a closing tag. These should be placed at the start and end of the text to be formatted.
 
@@ -42,23 +42,23 @@ Line breaks can be added using the <br> tag (no closing tag is required) and thi
 
 ### 4. Format any cells where students should enter unmarked data using the input radio button.
 
-[screenshot-5]
+![screenshot-6](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-6.png)
 
 ### 5. Enter the formulae for the answers to any calculations students should perform (or stages of these calculations) using the standard Excel format.
 
-[screenshot-6]
+![screenshot-7](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-7.png)
 
 Note that unlike Excel you will have to type in the cell references and cannot enter them by simply clicking on the appropriate cell in the spreadsheet. All simple functions will work in the spreadsheet question but be wary when using more complex functions, such as those for statistical tests, as not all formulae will work.
 
 ### 6. Format any cells where students should enter calculated values using the calculated question radio button.
 
-[screenshot-7]
+![screenshot-8](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-8.png)
 
 When formatting cells as calculated questions, you will also need to set how many marks are available for each calculation. The default is 1 mark per cell but you can change this on a cell to cell basis. 
 
 ### 7. Set the range for each cell formatted as a calculated question.
 
-[screenshot-8]
+![screenshot-9](https://raw.githubusercontent.com/LearningScience/moodle-qtype_lsciss/master/screenshots/screen-9.png)
 
 Select a cell and then use the area indicated above the spreadsheet to set whether the question should be marked according to the number of decimal places, significant figures or whether an absolute range should be used. 
 
@@ -90,7 +90,7 @@ Whichever option is selected, feedback as to the correct answer or the range of 
 
 In this example, the correct answer is 18.52 and an absolute range of 2 has been set:
 
-[screenshot-9]
+[screenshot-10]
 
 ### 8. Enter specific feedback for each calculation (if required).
 
